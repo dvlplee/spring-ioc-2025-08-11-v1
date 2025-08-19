@@ -13,7 +13,7 @@ public class Ut {
                 return str;
             }
 
-            return Character.toLowerCase(firstChar) + str.substring(1);
+            return Character.toLowerCase(firstChar) + str.substring(1); // 인덱스 1부터 끝까지 반환
         }
     }
 }

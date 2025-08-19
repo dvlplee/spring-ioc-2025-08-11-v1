@@ -1,2 +1,2 @@
-rootProject.name = "spring-ioc-clone"
+rootProject.name = "spring-ioc-team-0811"
 
